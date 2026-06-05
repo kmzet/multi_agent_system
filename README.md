@@ -1,4 +1,4 @@
-# course-creation-agent (Distributed)
+# Course-creation-agent (Distributed)
 
 A multi-agent system built with Google's Agent Development Kit (ADK) and Agent-to-Agent (A2A) protocol. It features a team of microservice agents that research, judge, and build content, orchestrated to deliver high-quality results.
 
